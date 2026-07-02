@@ -91,7 +91,7 @@
             bindings = <
 &kp F1          &kp F2            &kp F3       &kp F4   &kp F5                                           &kp C_BRI_UP        &kp C_VOL_UP          &kp C_VOL_DN           &kp K_MUTE        &kp LG(LS(NUMBER_4))
 &kp F6          &kp LG(MINUS)     &kp LS(TAB)  &kp TAB  &kp LG(PLUS)      &kp F11      &kp F13           &kp C_BRI_DN        &kp LC(LEFT_ARROW)    &kp LC(RIGHT_ARROW)    &kp LC(UP_ARROW)  &kp LS(LC(LG(NUMBER_4)))
-&kp LEFT_SHIFT  &kp F7            &kp F8       &kp F9   &kp F10           &kp F11      &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp LG(W)         &trans
+&kp LEFT_SHIFT  &kp F7            &kp F8       &kp F9   &kp F10           &kp F11      &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp LG(W)         &win_sw
 &trans          &kp LEFT_COMMAND  &kp F12      &trans   &kp LEFT_COMMAND  &trans       &kp LC(UP_ARROW)  &trans                                                                             &tog 8
             >;
 
@@ -187,7 +187,7 @@
             bindings = <
 &kp F1     &kp F2         &kp F3       &kp F4   &kp F5                             &kp C_BRI_UP   &kp C_VOL_UP        &kp C_VOLUME_DOWN    &kp K_MUTE   &kp LS(LG(S))
 &kp F6     &kp LC(MINUS)  &kp LS(TAB)  &kp TAB  &kp LC(PLUS)  &trans       &trans  &kp C_BRI_DEC  &kp LS(LC(LEFT))    &kp LS(LC(RIGHT))    &kp LG(TAB)  &kp LS(LG(S))
-&kp LSHFT  &kp F7         &kp F8       &kp F9   &kp F10       &kp F11      &trans  &trans         &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans       &trans
+&kp LSHFT  &kp F7         &kp F8       &kp F9   &kp F10       &kp F11      &trans  &trans         &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans       &mac_sw
 &trans     &kp LCTRL      &kp F12      &trans   &kp LALT      &trans       &trans  &trans                                                               &tog 8
             >;
 
