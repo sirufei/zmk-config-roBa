@@ -70,7 +70,7 @@
 &kp Q           &kp E         &kp U             &kp P                       &kp MINUS                                                            &kp X                   &kp W  &kp R  &kp Y  &kp PERIOD
 &kp G           &kp I         &kp A             &kp O                       &kp C                   &kp ESCAPE                    &kp TAB        &kp F                   &kp T  &kp N  &kp S  &kp H
 &kp LEFT_SHIFT  &kp Z         &kp B             &kp K                       &kp V                   &kp DEL                       &kp SLASH      &kp L                   &kp D  &kp M  &kp J  &kp COMMA
-&kp LEFT_ALT    &kp LEFT_WIN  &kp LEFT_CONTROL  &lt_to_layer_0 6 LC(SPACE)  &lt_to_layer_0 7 SPACE  &lt_to_layer_0 3 LG(TAB)      &kp BACKSPACE  &lt_to_layer_0 1 ENTER                       &kp UNDERSCORE
+&kp LEFT_ALT    &kp LEFT_WIN  &kp LEFT_CONTROL  &lt_to_layer_0 6 LC(SPACE)  &lt_to_layer_0 5 SPACE  &lt_to_layer_0 3 LG(TAB)      &kp BACKSPACE  &lt_to_layer_0 2 ENTER                       &kp UNDERSCORE
             >;
 
             sensor-bindings = <&inc_dec_kp LG(LEFT_BRACKET) LG(RIGHT_BRACKET)>;
@@ -92,7 +92,7 @@
 &kp F1          &kp F2            &kp F3       &kp F4   &kp F5                                           &kp C_BRI_UP        &kp C_VOL_UP          &kp C_VOL_DN           &kp K_MUTE        &kp LG(LS(NUMBER_4))
 &kp F6          &kp LG(MINUS)     &kp LS(TAB)  &kp TAB  &kp LG(PLUS)      &kp F11      &kp F13           &kp C_BRI_DN        &kp LC(LEFT_ARROW)    &kp LC(RIGHT_ARROW)    &kp LC(UP_ARROW)  &kp LS(LC(LG(NUMBER_4)))
 &kp LEFT_SHIFT  &kp F7            &kp F8       &kp F9   &kp F10           &kp F11      &kp LC(UP_ARROW)  &kp LC(LEFT_ARROW)  &kp LG(LEFT_BRACKET)  &kp LG(RIGHT_BRACKET)  &kp LG(W)         &trans
-&trans          &kp LEFT_COMMAND  &kp F12      &trans   &kp LEFT_COMMAND  &trans       &kp LC(UP_ARROW)  &trans                                                                             &trans
+&trans          &kp LEFT_COMMAND  &kp F12      &trans   &kp LEFT_COMMAND  &trans       &kp LC(UP_ARROW)  &trans                                                                             &tog 8
             >;
 
             sensor-bindings = <&inc_dec_kp LS(TAB) TAB>;
@@ -112,7 +112,7 @@
         MOUSE {
             bindings = <
 &trans  &trans  &trans  &trans  &bt BT_CLR                       &trans    &mkp MB3  &trans    &trans  &trans
-&trans  &trans  &trans  &trans  &trans      &trans       &trans  &mkp MB1  &mkp MB1  &mkp MB2  &mo 8   &trans
+&trans  &trans  &trans  &trans  &trans      &trans       &trans  &mkp MB1  &mkp MB1  &mkp MB2  &mo 7   &trans
 &trans  &trans  &trans  &trans  &win_sw     &mac_sw      &trans  &trans    &trans    &trans    &trans  &trans
 &trans  &trans  &trans  &trans  &trans      &trans       &trans  &trans                                &trans
             >;
@@ -152,7 +152,7 @@
 &kp L  &kp Q         &kp W         &kp E         &kp M                                        &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
 &kp T  &kp A         &kp S         &kp D         &kp F         &trans            &to 0        &trans        &trans        &trans        &trans        &trans
 &kp X  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp ESC           &bootloader  &trans        &trans        &trans        &trans        &bt BT_CLR
-&kp V  &kp J         &kp B         &kp Z         &kp SPACE     &kp LEFT_ALT      &trans       &trans                                                  &bt BT_CLR_ALL
+&kp V  &kp J         &kp B         &kp Z         &kp SPACE     &kp LEFT_ALT      &trans       &trans                                                  &tog 8
             >;
         };
 
@@ -188,7 +188,7 @@
 &kp F1     &kp F2         &kp F3       &kp F4   &kp F5                             &kp C_BRI_UP   &kp C_VOL_UP        &kp C_VOLUME_DOWN    &kp K_MUTE   &kp LS(LG(S))
 &kp F6     &kp LC(MINUS)  &kp LS(TAB)  &kp TAB  &kp LC(PLUS)  &trans       &trans  &kp C_BRI_DEC  &kp LS(LC(LEFT))    &kp LS(LC(RIGHT))    &kp LG(TAB)  &kp LS(LG(S))
 &kp LSHFT  &kp F7         &kp F8       &kp F9   &kp F10       &kp F11      &trans  &trans         &kp LA(LEFT_ARROW)  &kp LA(RIGHT_ARROW)  &trans       &trans
-&trans     &kp LCTRL      &kp F12      &trans   &kp LALT      &trans       &trans  &trans                                                               &trans
+&trans     &kp LCTRL      &kp F12      &trans   &kp LALT      &trans       &trans  &trans                                                               &tog 8
             >;
 
             sensor-bindings = <&inc_dec_kp LS(TAB) TAB>;
