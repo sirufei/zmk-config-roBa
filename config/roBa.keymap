@@ -67,10 +67,10 @@
 
         default_layer {
             bindings = <
-&kp Q           &kp E         &kp U             &kp P                       &kp MINUS                                                            &kp X                   &kp W  &kp R  &kp Y  &kp PERIOD
-&kp G           &kp I         &kp A             &kp O                       &kp C                   &kp ESCAPE                    &kp TAB        &kp F                   &kp T  &kp N  &kp S  &kp H
-&kp LEFT_SHIFT  &kp Z         &kp B             &kp K                       &kp V                   &kp DEL                       &kp SLASH      &kp L                   &kp D  &kp M  &kp J  &kp COMMA
-&kp LEFT_ALT    &kp LEFT_WIN  &kp LEFT_CONTROL  &lt_to_layer_0 7 LC(SPACE)  &lt_to_layer_0 6 SPACE  &lt_to_layer_0 3 LG(TAB)      &kp BACKSPACE  &lt_to_layer_0 2 ENTER                       &kp UNDERSCORE
+&kp Q           &kp E         &kp U             &kp P                         &kp MINUS                                                              &kp X                   &kp W  &kp R  &kp Y  &kp PERIOD
+&kp G           &kp I         &kp A             &kp O                         &kp C                   &kp ESCAPE                      &kp TAB        &kp F                   &kp T  &kp N  &kp S  &kp H
+&kp LEFT_SHIFT  &kp Z         &kp B             &kp K                         &kp V                   &kp DEL                         &kp SLASH      &kp L                   &kp D  &kp M  &kp J  &kp COMMA
+&kp LEFT_ALT    &kp LEFT_WIN  &kp LEFT_CONTROL  &lt_to_layer_0 (7) LC(SPACE)  &lt_to_layer_0 6 SPACE  &lt_to_layer_0 (3) LG(TAB)      &kp BACKSPACE  &lt_to_layer_0 2 ENTER                       &kp UNDERSCORE
             >;
 
             sensor-bindings = <&inc_dec_kp LG(LEFT_BRACKET) LG(RIGHT_BRACKET)>;
@@ -78,10 +78,10 @@
 
         layer_8 {
             bindings = <
-&kp Q      &kp E      &kp U     &kp P                   &kp MINUS                                                         &kp X                    &kp W  &kp R  &kp Y  &kp DOT
-&kp G      &kp I      &kp A     &kp O                   &kp C                    &kp ESC                        &kp TAB   &kp F                    &kp T  &kp N  &kp S  &kp H
-&kp LSHFT  &kp Z      &kp B     &kp K                   &kp V                    &kp DEL                        &kp FSLH  &kp L                    &kp D  &kp M  &kp J  &kp COMMA
-&kp LALT   &kp LCTRL  &kp LGUI  &lt_to_layer_0 9 GRAVE  &lt_to_layer_0 10 SPACE  &lt_to_layer_0 11 LG(TAB)      &kp BSPC  &lt_to_layer_0 12 ENTER                       &kp MINUS
+&kp Q      &kp E      &kp U     &kp P                   &kp MINUS                                                           &kp X                    &kp W  &kp R  &kp Y  &kp DOT
+&kp G      &kp I      &kp A     &kp O                   &kp C                    &kp ESC                          &kp TAB   &kp F                    &kp T  &kp N  &kp S  &kp H
+&kp LSHFT  &kp Z      &kp B     &kp K                   &kp V                    &kp DEL                          &kp FSLH  &kp L                    &kp D  &kp M  &kp J  &kp COMMA
+&kp LALT   &kp LCTRL  &kp LGUI  &lt_to_layer_0 9 GRAVE  &lt_to_layer_0 10 SPACE  &lt_to_layer_0 (11) LG(TAB)      &kp BSPC  &lt_to_layer_0 12 ENTER                       &kp MINUS
             >;
 
             sensor-bindings = <&inc_dec_kp LA(LEFT_ARROW) LA(RIGHT_ARROW)>;
@@ -140,7 +140,7 @@
 
         number {
             bindings = <
-&trans            &trans            &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LS(LCTRL)                               &kp PLUS      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp SLASH
+&trans            &trans            &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LC(TILDE)                               &kp PLUS      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp SLASH
 &kp LEFT_COMMAND  &trans            &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp CARET        &trans      &kp COMMA      &kp EQUAL     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp ASTERISK
 &kp LEFT_SHIFT    &trans            &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp RIGHT_BRACE  &trans      &kp PERIOD     &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp MINUS
 &trans            &kp LEFT_COMMAND  &kp LEFT_SHIFT        &trans                 &trans           &trans      &kp BACKSPACE  &kp ENTER                                               &kp PLUS
