@@ -49,6 +49,13 @@
             bindings = <&bt BT_SEL 1 &tog 3>;
             label = "WIN_SW";
         };
+
+        tirudaen: tirudaen {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none>;
+            label = "TIRUDAEN";
+        };
     };
 
     behaviors {
@@ -140,7 +147,7 @@
 
         number {
             bindings = <
-&trans            &trans            &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LC(TILDE)                               &kp PLUS      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp SLASH
+&trans            &trans            &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp LC(TILDE2)                              &kp PLUS      &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp SLASH
 &kp LEFT_COMMAND  &trans            &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp CARET        &trans      &kp COMMA      &kp EQUAL     &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp ASTERISK
 &kp LEFT_SHIFT    &trans            &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp RIGHT_BRACE  &trans      &kp PERIOD     &kp NUMBER_0  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp MINUS
 &trans            &kp LEFT_COMMAND  &kp LEFT_SHIFT        &trans                 &trans           &trans      &kp BACKSPACE  &kp ENTER                                               &kp PLUS
